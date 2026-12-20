@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Safety net: the app may load only its own built-in files, never anything from the internet -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; worker-src 'self'; manifest-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pilot Light privacy policy</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3c3 6 9 8 9 16a9 9 0 0 1-18 0c0-5 3-7 4-11 2 3 3 4 5 4-1-3-1-6 0-9z' fill='%23ff8a5b'/%3E%3C/svg%3E">
@@ -64,13 +66,17 @@ small{color:var(--mute)}
   <ul>
     <li><b>When you share or copy it.</b> The doctor summary, your results and your workplace talking points can be sent with Share or Copy. You choose the app and the person to send them to. After that, that app's own privacy practices apply.</li>
     <li><b>When you tap a link.</b> Crisis numbers open your phone's dialer or messages app. Website links, such as 988lifeline.org, open in your browser. Those services have their own privacy policies.</li>
-    <li><b>Your device backup.</b> If you have turned on Android's backup to your Google account, Android may include the app's saved data in that backup, so it can be restored on a new phone. This backup is managed by Google under your account settings. We do not receive it.</li>
   </ul>
 
+  <h2>Phone backups and moving to a new phone</h2>
+  <p>Pilot Light opts out of Android's backup to your Google account and of transfers from one phone to another. Your answers, scores and notes are not copied anywhere, so they stay on this phone only. This also means they do not come with you to a new phone and cannot be restored if your phone is lost or reset. To keep a record, copy your results or share a summary with yourself.</p>
+  <h2>App lock</h2>
+  <p>You can choose to protect the app with a PIN. Your PIN is never saved: the app keeps only a scrambled version (a salted hash) on your phone, which it uses to check the PIN you enter. If you turn on fingerprint or face unlock, Android checks your fingerprint or face and tells the app only whether it matched. Pilot Light never sees or stores your fingerprint or face. The lock keeps other people out of the app; it does not encrypt the saved data.</p>
   <h2>Permissions the app uses</h2>
   <ul>
     <li><b>Notifications</b> (you are asked first): only if you turn on reminders, to remind you to check in and to follow up on a workplace conversation.</li>
     <li><b>Run at startup</b> and <b>prevent the phone from sleeping</b>: so scheduled reminders still arrive after your phone restarts or while it is asleep.</li>
+    <li><b>Fingerprint or face</b> (biometric hardware): only if you turn on fingerprint or face unlock for the app lock.</li>
     <li><b>Vibration</b>: for gentle haptic feedback on taps and breathing cues.</li>
     <li><b>Keep the screen on</b>: only during a breathing session, so the guidance and sounds keep playing.</li>
     <li><b>Internet</b>: included by the app framework. Pilot Light does not use it to send any of your information.</li>
