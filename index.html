@@ -15,11 +15,11 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-header{background:#123c45;color:#fff;padding:calc(28px + var(--safe-area-inset-top,env(safe-area-inset-top))) max(20px,5vw) 28px}
+header{background:#123c45;color:#fff;padding:calc(28px + var(--safe-area-inset-top,env(safe-area-inset-top))) max(20px,5vw,calc(12px + var(--safe-area-inset-right,env(safe-area-inset-right)))) 28px max(20px,5vw,calc(12px + var(--safe-area-inset-left,env(safe-area-inset-left))))}
 header a{color:#ffc36b;font-weight:800;text-decoration:none}
 h1{font-size:clamp(32px,7vw,44px);line-height:1.08;margin:14px 0 8px;font-weight:900}
 header p{color:#cfe5e2;margin:0;max-width:60ch}
-main{max-width:720px;margin:0 auto;padding:8px max(20px,5vw) calc(48px + var(--safe-area-inset-bottom,env(safe-area-inset-bottom)))}
+main{max-width:720px;margin:0 auto;padding:8px max(20px,5vw,calc(12px + var(--safe-area-inset-right,env(safe-area-inset-right)))) calc(48px + var(--safe-area-inset-bottom,env(safe-area-inset-bottom))) max(20px,5vw,calc(12px + var(--safe-area-inset-left,env(safe-area-inset-left))))}
 h2{font-size:21px;line-height:1.2;margin:30px 0 8px;font-weight:900}
 p,li{max-width:68ch}ul{padding-left:22px}li{margin-bottom:6px}
 a{color:var(--teal2);font-weight:700}
@@ -32,7 +32,7 @@ small{color:var(--mute)}
 <header>
   <span style="color:#ffc36b;font-weight:800">Always Burn Bright</span>
   <h1>Privacy policy</h1>
-  <p>Always Burn Bright: stress &amp; burnout check · Effective December 29, 2026</p>
+  <p>Always Burn Bright: stress &amp; burnout check · Effective January 1, 2027</p>
 </header>
 <main>
   <div class="sum">
@@ -57,6 +57,7 @@ small{color:var(--mute)}
     <li>The tips you save to your plan, and the minutes you spend on breathing exercises</li>
     <li>Your settings, such as reminder times and sound choices</li>
   </ul>
+  <p>If some of this saved information is ever damaged and cannot be read, the app keeps a copy of it in the same place on your device before starting fresh, and tells you.</p>
   <p>We do not have servers that receive this information, and we cannot see it. Some of it, such as your stress and burnout answers, is health-related, which is why we keep it on your device only.</p>
 
   <h2>What we collect</h2>
@@ -84,7 +85,7 @@ small{color:var(--mute)}
   </ul>
 
   <h2>Deleting your information</h2>
-  <p>Open <b>Progress → Your data → Delete all data</b> in the app to remove your answers, scores, notes, saved tips and breathing history. Your app lock, reminder and sound settings are kept so the app keeps working the way you set it up; you can turn the lock and reminders off in the app. Uninstalling the app removes everything it has stored on your device. Because we never receive your information, there is nothing for us to delete on our side.</p>
+  <p>Open <b>Progress → Your data → Delete all data</b> in the app to remove your answers, scores, notes, saved tips and breathing history, including any copies the app kept of damaged information. Your app lock, reminder and sound settings are kept so the app keeps working the way you set it up; you can turn the lock and reminders off in the app. If you forget your PIN, <b>Forgot PIN?</b> on the lock screen erases everything the app has saved, including the lock and your settings. Uninstalling the app removes everything it has stored on your device. Because we never receive your information, there is nothing for us to delete on our side.</p>
 
   <h2>Children</h2>
   <p>Always Burn Bright is intended for adults aged 18 and over. It is not directed at children, and it does not collect information from anyone, including children.</p>
